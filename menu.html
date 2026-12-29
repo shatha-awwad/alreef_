@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الريف ريستورانت | قائمة الطعام</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="reef-header">
+        <div class="reef-brand">
+            <h1>الريف ريستورانت</h1>
+            <p>خيرات الريف: أجبان، لحوم، طيور بلدية، وزرع طازج</p>
+        </div>
+
+        <nav class="reef-nav" aria-label="التنقل الرئيسي">
+            <a href="index.html">الرئيسية</a>
+            <a href="menu.html" class="active">قائمة الطعام</a>
+            <a href="contact.html">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="menu-section">
+            <h2>قائمة الطعام والمنتجات البلدية</h2>
+            <p>مطبخ ريفي متكامل يجمع بين الفطور، الغداء، الحلويات، والعصائر</p>
+
+            <div class="filter-bar" role="group" aria-label="تصفية القائمة">
+                <button type="button" class="filter-btn active" data-category="all">الكل</button>
+                <button type="button" class="filter-btn" data-category="breakfast">الفطور</button>
+                <button type="button" class="filter-btn" data-category="lunch">الغداء</button>
+                <button type="button" class="filter-btn" data-category="desserts">الحلويات</button>
+                <button type="button" class="filter-btn" data-category="drinks">العصائر والمشروبات</button>
+            </div>
+
+            <div class="cards">
+                <article class="card" data-category="breakfast">
+                    <img src="images/reef-table.jpg" alt="فطور الريف المتكامل">
+                    <h3>فطور الريف المتكامل</h3>
+                    <div class="desc-box">
+                        <p>أجبان، لبنة، زعتر، زيت زيتون، بندورة، وخبز طابون - <span class="price-tag">₪25</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="breakfast">
+                    <img src="images/dairy.jpg" alt="جبنة بلدية بيضاء">
+                    <h3>جبنة بلدية بيضاء</h3>
+                    <div class="desc-box">
+                        <p>جبنة طازجة من حليب الأبقار الطبيعي - <span class="price-tag">₪25</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="breakfast">
+                    <img src="images/eggs.jpg" alt="بيض بلدي">
+                    <h3>بيض بلدي</h3>
+                    <div class="desc-box">
+                        <p>بيض بلدي طازج مع لمسة ريفية - <span class="price-tag">₪20</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="breakfast">
+                    <img src="images/ghee-butter.jpg" alt="قشطة حليب وزبدة بلدية">
+                    <h3>قشطة حليب وزبدة بلدية</h3>
+                    <div class="desc-box">
+                        <p>قشطة طازجة وزبدة طبيعية من حليب الأبقار - <span class="price-tag">₪35</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="breakfast">
+                    <img src="images/oil-thyme.jpg" alt="زيت زيتون وزعتر">
+                    <h3>زيت زيتون وزعتر</h3>
+                    <div class="desc-box">
+                        <p>زيت زيتون بلدي مع زعتر وخبز طابون - <span class="price-tag">₪15</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="breakfast">
+                    <img src="images/fataer.jpg" alt="فطائر طابون">
+                    <h3>فطائر طابون</h3>
+                    <div class="desc-box">
+                        <p>فطائر ريفية مخبوزة في فرن الطابون البلدي - <span class="price-tag">₪15</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="breakfast">
+                    <img src="images/hummus-ful.jpg" alt="حمص وفول">
+                    <h3>حمص وفول</h3>
+                    <div class="desc-box">
+                        <p>حمص وفول متبل على الطريقة الريفية - <span class="price-tag">₪22</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="lunch">
+                    <img src="images/grill.jpg" alt="مشاوي الريف المشكلة">
+                    <h3>مشاوي الريف المشكلة</h3>
+                    <div class="desc-box">
+                        <p>لحوم وكفتة ريفية محضرة على الفحم - <span class="price-tag">₪55</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="lunch">
+                    <img src="images/rice-dishes.jpg" alt="أرز وطبخات بيتية">
+                    <h3>أرز وطبخات بيتية</h3>
+                    <div class="desc-box">
+                        <p>أطباق بيتية محضرة يومياً على أصولها - <span class="price-tag">₪45</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="lunch">
+                    <img src="images/musakhan.jpg" alt="مسخن فلسطيني بلدي">
+                    <h3>مسخن فلسطيني بلدي</h3>
+                    <div class="desc-box">
+                        <p>دجاج بلدي مع بصل مكرمل وسماق وزيت زيتون على خبز طابون - <span class="price-tag">₪45</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="lunch">
+                    <img src="images/salads.jpg" alt="سلطات ومقبلات">
+                    <h3>سلطات ومقبلات</h3>
+                    <div class="desc-box">
+                        <p>سلطات وخضار موسمية طازجة من الحقل - <span class="price-tag">₪20</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="desserts">
+                    <img src="images/kunafeh.jpg" alt="كنافة ريفية">
+                    <h3>كنافة ريفية</h3>
+                    <div class="desc-box">
+                        <p>كنافة ساخنة بالسمنة البلدية والجبن الطازج - <span class="price-tag">₪25</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="desserts">
+                    <img src="images/honey-jam.jpg" alt="عسل ومربى">
+                    <h3>عسل ومربى</h3>
+                    <div class="desc-box">
+                        <p>عسل طبيعي ومربيات بيتية من الريف - <span class="price-tag">₪35</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="desserts">
+                    <img src="images/kunafeh-arabic.jpg" alt="كنافة عربية">
+                    <h3>كنافة عربية</h3>
+                    <div class="desc-box">
+                        <p>كنافة عربية مقرمشة بالقطر والفستق - <span class="price-tag">₪25</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="desserts">
+                    <img src="images/kunafeh-nabulsia.jpg" alt="كنافة نابلسية">
+                    <h3>كنافة نابلسية</h3>
+                    <div class="desc-box">
+                        <p>كنافة نابلسية ساخنة بالجبن البلدي والقطر - <span class="price-tag">₪28</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="desserts">
+                    <img src="images/gullash.jpg" alt="جلاش">
+                    <h3>جلاش</h3>
+                    <div class="desc-box">
+                        <p>جلاش محشو ومخبوز بالفرن مع القطر - <span class="price-tag">₪22</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="drinks">
+                    <img src="images/juice-mango.jpg" alt="عصير مانجا">
+                    <h3>عصير مانجا</h3>
+                    <div class="desc-box">
+                        <p>عصير مانجا طبيعي طازج - <span class="price-tag">₪12</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="drinks">
+                    <img src="images/juice-orange.jpg" alt="عصير برتقال">
+                    <h3>عصير برتقال</h3>
+                    <div class="desc-box">
+                        <p>عصير برتقال طازج معصور يومياً - <span class="price-tag">₪10</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="drinks">
+                    <img src="images/juice-lemon-mint.jpg" alt="ليمون بالنعناع">
+                    <h3>ليمون بالنعناع</h3>
+                    <div class="desc-box">
+                        <p>ليمون طازج مع نعناع بلدي - <span class="price-tag">₪10</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="drinks">
+                    <img src="images/juice-pomegranate.jpg" alt="عصير رمان">
+                    <h3>عصير رمان</h3>
+                    <div class="desc-box">
+                        <p>عصير رمان طبيعي - <span class="price-tag">₪14</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="drinks">
+                    <img src="images/juice-guava.jpg" alt="عصير جوافة">
+                    <h3>عصير جوافة</h3>
+                    <div class="desc-box">
+                        <p>عصير جوافة طازج - <span class="price-tag">₪12</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="drinks">
+                    <img src="images/tea.jpg" alt="شاي">
+                    <h3>شاي</h3>
+                    <div class="desc-box">
+                        <p>شاي ساخن بنكهة الريف - <span class="price-tag">₪5</span></p>
+                    </div>
+                </article>
+
+                <article class="card" data-category="drinks">
+                    <img src="images/coffee.jpg" alt="قهوة">
+                    <h3>قهوة</h3>
+                    <div class="desc-box">
+                        <p>قهوة محمصة ومطحونة طازجة - <span class="price-tag">₪7</span></p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="reef-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>تابعنا</h3>
+                <div class="social-links">
+                    <a href="#">فيسبوك</a>
+                    <a href="#">إنستغرام</a>
+                    <a href="#">تويتر</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>ساعات العمل</h3>
+                <p>السبت - الخميس: 8:00 ص - 11:00 م</p>
+                <p>الجمعة: 1:00 م - 11:00 م</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>موقعنا</h3>
+                <p>الريف ريستورانت</p>
+                <p>العنوان: غزة</p>
+            </div>
+        </div>
+
+        <p class="footer-copy">جميع الحقوق محفوظة © الريف ريستورانت</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
